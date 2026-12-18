@@ -1,4 +1,4 @@
-# 👋 Hey there, I'm Mike DoubleYou
+# 👋 Hey there, I'm Mike
 
 💻 **Software Engineer** | 🎨 **Tech Enthusiast** | 🛠️ **Solo developer of Freally Products**
 
