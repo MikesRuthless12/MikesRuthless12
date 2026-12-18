@@ -1,6 +1,6 @@
 # 👋 Hey there, I'm Mike DoubleYou
 
-💻 **Software Engineer** | 🎨 **Tech Enthusiast**
+💻 **Software Engineer** | 🎨 **Tech Enthusiast** | 🛠️ **Solo developer of Freally Products**
 
 ---
 
@@ -8,8 +8,10 @@
 
 I'm **Mike Weaver**, known online as **Mike DoubleYou** — a passionate software engineer focused primarily on building **Cross-Platform Applications**, with deep roots in **Windows Desktop Applications**.  
 
+I build **Freally Products** (said *“Fer-Really”*), my own line of cross-platform desktop apps and audio tools.
+
 I love creating tools that make systems faster, smarter, and more intuitive.  
-WinForms used to be my home turf; these days it’s cross-platform software development. I’m fluent in a variety of other technologies and enjoy jumping between ecosystems to solve interesting problems.
+WinForms used to be my home turf; these days it’s cross-platform software development, mostly in **Rust**. I’m fluent in a variety of other technologies and enjoy jumping between ecosystems to solve interesting problems.
 
 ---
 
@@ -17,12 +19,14 @@ WinForms used to be my home turf; these days it’s cross-platform software deve
 
 | Category | Tools / Languages |
 |-----------|------------------|
-| 💼 **Primary Focus** | Cross-Platform Desktop Applications |
-| 🧩 **Also Experienced In** | C++, Java, Python, Rust, & VB.Net |
+| 💼 **Primary Focus** | Cross-Platform Desktop Applications & Audio Software |
+| 🦀 **Main Language** | Rust |
+| 🧩 **Also Experienced In** | C++, Java, Python, & VB.Net |
 | 🌐 **Web Development** | HTML5, CSS3, JavaScript, TypeScript |
+| 🎛️ **Audio** | Audio plugins (VST3, CLAP), DSP |
 | 🗃️ **Databases** | SQL, SQLite, MySQL |
-| ⚙️ **Other Tools & Frameworks** | .NET Core, Visual Studio, Git, WinAPI, NetBeans |
-| 🧠 **Special Interests** | UI/UX Design, Performance Optimization, Automation |
+| ⚙️ **Other Tools & Frameworks** | .NET Core, Visual Studio, VS Code, Git, WinAPI, NetBeans |
+| 🧠 **Special Interests** | UI/UX Design, Typography, Performance Optimization, Automation |
 
 ---
 
@@ -31,10 +35,11 @@ WinForms used to be my home turf; these days it’s cross-platform software deve
 - ⚡ **High-performance desktop utilities**  
 - 🧩 **Multithreaded file management systems**  
 - 🗂️ **Advanced copy/move operations with detailed UI feedback**  
+- 🎚️ **Audio software and plugins**  
 - 🔧 **Developer productivity tools**  
 - 💬 **Interactive software with custom UIs & Win32 integrations**
 
-I’m always working on new tools that bridge **ease of use** with **technical precision** — making Windows development smoother and more modern.
+I’m always working on new tools that bridge **ease of use** with **technical precision**, on Windows, macOS and Linux.
 
 ---
 
@@ -60,6 +65,4 @@ I’m always working on new tools that bridge **ease of use** with **technical p
 
 ---
 
-Thanks for stopping by — feel free to check out my repos or connect with me on LinkedIn!
-
-⭐️ *If you like my work, consider starring a project — it helps me know what’s most useful to the community.*
+Thanks for stopping by! My projects are private for now while I finish them — feel free to connect with me on LinkedIn in the meantime.
