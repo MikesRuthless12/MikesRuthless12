@@ -21,7 +21,7 @@ WinForms used to be my home turf; these days it’s cross-platform software deve
 |-----------|------------------|
 | 💼 **Primary Focus** | Cross-Platform Desktop Applications & Audio Software |
 | 🦀 **Main Language** | Rust |
-| 🧩 **Also Experienced In** | C++, Java, Python, C# & VB.Net |
+| 🧩 **Also Experienced In** | C++, Java, Python, C# & VB.NET |
 | 🌐 **Web Development** | HTML5, CSS3, JavaScript, TypeScript |
 | 🎛️ **Audio** | Audio plugins (VST3, CLAP), DSP |
 | 🗃️ **Databases** | SQL, SQLite, MySQL |
