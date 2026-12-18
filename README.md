@@ -65,4 +65,4 @@ I’m always working on new tools that bridge **ease of use** with **technical p
 
 ---
 
-Thanks for stopping by! My projects are private for now while I finish them — feel free to connect with me on LinkedIn in the meantime.
+Thanks for stopping by! My projects are private for now while I finish them.
