@@ -6,7 +6,7 @@
 
 ## 🧑‍💼 About Me
 
-I'm **Mike Weaver**, known online as **Mike DoubleYou** — a passionate software engineer focused primarily on building **Cross-Platform Applications**, with deep roots in **Windows Desktop Applications**.  
+I'm **Mike Weaver**, a passionate software engineer focused primarily on building **Cross-Platform Applications**, with deep roots in **Windows Desktop Applications**.  
 
 I build **Freally Products** (said *“Fer-Really”*), my own line of cross-platform desktop apps and audio tools.
 
